@@ -77,8 +77,22 @@
         .secret-levels button { min-height: 37px; border: 1px solid var(--line); background: transparent; cursor: pointer; font: 10px var(--mono); }
         .secret-levels button:hover { border-color: var(--ink); }
 
-        /* 01: чистый лист, на котором первые строки выглядят написанными от руки. */
-        body[data-stage="1"] { font-family: var(--pencil); }
+        /* 01: белый скомканный лист с первыми строками от руки. */
+        body[data-stage="1"] {
+            --paper: #fff;
+            --line: #dedede;
+            font-family: var(--pencil);
+            background-color: #fff;
+            background-image: none;
+            background-attachment: fixed;
+            background-size: cover;
+        }
+        body[data-stage="1"] .page-noise { opacity: .1; }
+        body[data-stage="1"] .level-card {
+            border-color: #dedede;
+            background: linear-gradient(145deg, #ffffffed, #f8f8f8f5);
+            box-shadow: 0 16px 42px #33333312, inset 0 1px #ffffff;
+        }
         body[data-stage="1"] .stage-title { font-weight: 400; letter-spacing: -.025em; }
 
         /* 21–40: вес, трещины и непослушные предметы. */

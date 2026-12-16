@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="paper" cx="50%" cy="44%" r="78%">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".68" stop-color="#fafafa"/>
+      <stop offset="1" stop-color="#ededed"/>
+    </radialGradient>
+    <linearGradient id="facet-a" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#e9e9e9"/>
+    </linearGradient>
+    <linearGradient id="facet-b" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#f0f0f0"/>
+      <stop offset=".55" stop-color="#fff"/>
+      <stop offset="1" stop-color="#f6f6f6"/>
+    </linearGradient>
+    <linearGradient id="facet-c" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#f5f5f5"/>
+      <stop offset=".5" stop-color="#e8e8e8"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="2" seed="14"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#paper)"/>
+
+  <g opacity=".8">
+    <path d="M0 0 310 125 505 0 675 235 520 340 205 310 0 235Z" fill="url(#facet-a)"/>
+    <path d="M505 0 790 110 1010 270 900 430 675 235Z" fill="url(#facet-b)"/>
+    <path d="M790 110 1110 0 1290 130 1010 270Z" fill="#f4f4f4"/>
+    <path d="M1110 0 1600 0 1600 360 1290 130Z" fill="url(#facet-a)"/>
+    <path d="M0 235 205 310 190 420 0 610Z" fill="#f1f1f1"/>
+    <path d="M205 310 520 340 460 650 190 420Z" fill="url(#facet-b)"/>
+    <path d="M520 340 675 235 900 430 720 470 460 650Z" fill="url(#facet-c)"/>
+    <path d="M900 430 1010 270 1290 130 1410 390 1190 500Z" fill="url(#facet-a)"/>
+    <path d="M1290 130 1600 360 1600 570 1410 390Z" fill="#f0f0f0"/>
+    <path d="M0 610 190 420 460 650 300 850 0 1000Z" fill="url(#facet-a)"/>
+    <path d="M460 650 720 470 900 690 650 1000 300 850Z" fill="url(#facet-b)"/>
+    <path d="M720 470 1190 500 900 690Z" fill="#f0f0f0"/>
+    <path d="M1190 500 1410 390 1600 570 1600 880 1280 760Z" fill="url(#facet-c)"/>
+    <path d="M900 690 1190 500 1280 760 1300 1000 950 900 650 1000Z" fill="url(#facet-a)"/>
+    <path d="M0 1000 300 850 650 1000Z" fill="#f3f3f3"/>
+    <path d="M1300 1000 1280 760 1600 880 1600 1000Z" fill="url(#facet-b)"/>
+  </g>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#8e8e8e" stroke-width="15" opacity=".12">
+      <path d="M-30 215 205 310 310 125 520 340 675 235 790 110 1010 270 1290 130 1640 360"/>
+      <path d="M-30 625 190 420 460 650 720 470 900 690 1190 500 1410 390 1640 585"/>
+      <path d="M165 1030 300 850 460 650 520 340"/>
+      <path d="M620 -35 675 235 900 430 900 690 950 1035"/>
+      <path d="M1140 -35 1010 270 1190 500 1280 760 1320 1035"/>
+    </g>
+    <g stroke="#fff" stroke-width="5" opacity=".9">
+      <path d="M-30 202 205 296 310 112 520 327 675 222 790 97 1010 257 1290 117 1640 347"/>
+      <path d="M-30 612 190 407 460 637 720 457 900 677 1190 487 1410 377 1640 572"/>
+      <path d="M165 1015 300 835 460 635 520 325"/>
+      <path d="M620 -35 675 220 900 415 900 675 950 1020"/>
+      <path d="M1140 -35 1010 255 1190 485 1280 745 1320 1020"/>
+    </g>
+    <g stroke="#b5b5b5" stroke-width="2" opacity=".48">
+      <path d="M0 235 205 310 190 420 460 650 300 850 0 1000"/>
+      <path d="M505 0 520 340 720 470 650 1000"/>
+      <path d="M1110 0 1010 270 1190 500 900 690"/>
+      <path d="M1600 360 1410 390 1280 760 1300 1000"/>
+    </g>
+  </g>
+
+  <rect width="1600" height="1000" fill="#888" filter="url(#grain)" opacity=".035"/>
+</svg>
