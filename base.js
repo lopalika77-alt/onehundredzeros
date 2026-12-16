@@ -11,6 +11,11 @@
     const progressLabel = document.querySelector('#progress-label');
     const progressCaption = document.querySelector('#progress-caption');
     const solved = new Set(readStored('onehundredzeros-demo-solved', []).filter(number => levels.some(level => level.number === number)));
+    // Level 0 is an in-run ending; a completed route starts over on the next visit.
+    if (solved.size === levels.length) {
+        solved.clear();
+        persist();
+    }
     const stageNames = ['НАЧАЛО', 'ТРЕЩИНЫ', 'НАБЛЮДЕНИЕ', 'СБОЙ', 'СИНГУЛЯРНОСТЬ'];
     const firstUnsolvedIndex = levels.findIndex(level => !solved.has(level.number));
     let currentIndex = firstUnsolvedIndex === -1 ? levels.length - 1 : firstUnsolvedIndex;
@@ -346,6 +351,5 @@
         }
     }, { passive: true });
 
-    if (solved.size === levels.length) showLevelZero();
-    else renderLevel(currentIndex);
+    renderLevel(currentIndex);
     setInterval(updateClock, 30000);
